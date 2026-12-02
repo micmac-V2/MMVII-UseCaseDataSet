@@ -10,17 +10,17 @@ if [ ! -f LE04.e57 ]; then
 fi
 
 # Import starting points coordinates for survey
-MMVII ImportGCP coord.cor ANXYZSxSySz Init AddInfoFree=0 Comment='*' ChSys=['IGNF:RGF93CC48','RTL*1669720*7293662*0*IGNF:RGF93CC48']
+MMVII ImportGCP input_data/coord.cor ANXYZSxSySz Init AddInfoFree=0 Comment='*' ChSys=['IGNF:RGF93CC48','RTL*1669720*7293662*0*IGNF:RGF93CC48']
 
 # Import the geodetic survey measurements
-MMVII ImportOBS 20260703_dh.obs Survey
+MMVII ImportOBS input_data/20260703_dh.obs Survey
 
 # Compute geodetic survey
 MMVII OriBundleAdj NONE NONE NONE TopoDirIn=Survey GCP3D=[[Init,1,SurveyGCPs]]
 
 # import tie points
 mkdir -p MMVII-PhgrProj/MulTieP/TPv1/
-cp -Rf TPv1/* MMVII-PhgrProj/MulTieP/TPv1/
+unzip input_data/TPv1.zip -d MMVII-PhgrProj/MulTieP/TPv1/
 
 # Create a default calibration
 MMVII OriCreateCalib 'FG0A040[5678].JPG' Calib Proj=FE_EquiDist
@@ -33,7 +33,7 @@ MMVII OriPoseEstimGlobHierarchical "FG0A040[5678].*.JPG" Rel Calib Rel
 MMVII OriBundleAdj "FG0A040[5678].*.JPG" Rel RelAdj AddTieP=[TPv1,1,1,100]
 
 # Extract targets on images
-MMVII CodedTargetCheckBoardExtract ".*.JPG" IGNIndoor_Nbb14_Freq2_Hamm3_Run4_4_SpecEncoding_FullSpecif.xml StrV=J
+MMVII CodedTargetCheckBoardExtract ".*.JPG" input_data/IGNIndoor_Nbb14_Freq2_Hamm3_Run4_4_SpecEncoding_FullSpecif.xml StrV=J
 
 # Bascule on GCPs from survey, gets stats and visualization
 MMVII GCPAbsOri "FG0A040[5678].*.JPG" RelAdj Std SurveyGCPs Init
@@ -45,7 +45,7 @@ MMVII ImportTLS LE03.e57 LE03 a
 MMVII ImportTLS LE04.e57 LE04 a
 
 # Extract coded targets
-MMVII CodedTargetCheckBoardExtract "LE..-a.tsl.gif" IGNIndoor_Nbb14_Freq2_Hamm3_Run4_4_SpecEncoding_FullSpecif.xml StrV='J' ModeDist=PlaneEstim
+MMVII CodedTargetCheckBoardExtract "LE..-a.tsl.gif" input_data/IGNIndoor_Nbb14_Freq2_Hamm3_Run4_4_SpecEncoding_FullSpecif.xml StrV='J' ModeDist=PlaneEstim
 
 # Initialize TLS poses with GCPs
 MMVII InitTLS LE03-a.tsl.gif Init GCP3D=SurveyGCPs GCP2D=Std
