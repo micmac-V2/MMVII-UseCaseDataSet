@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<Root>
+   <Type>"MMVII_Serialization"</Type>
+   <Version>"0.0.0"</Version>
+   <Data>
+      <FullSpecifTarget>
+         <BitEncoding>
+            <Specifs>
+               <Type>"IGNIndoor"</Type>
+               <NbBits>14</NbBits>
+               <FreqCircEq>2</FreqCircEq>
+               <MinHammingD>3</MinHammingD>
+               <UseHammingCode>0</UseHammingCode>
+               <MaxRunL>4 4</MaxRunL>
+               <Parity>3</Parity>
+               <MaxNb>1000</MaxNb>
+               <Base4N>10</Base4N>
+               <Computed>
+                  <Prefix>"IGNIndoor_Nbb14_Freq2_Hamm3_Run4_4"</Prefix>
+                  <NbDigit>3</NbDigit>
+                  <TargetNamePrefix>""</TargetNamePrefix>
+                  <MaxNum>199</MaxNum>
+                  <MaxLowCode>15226</MaxLowCode>
+                  <MaxCodeEqui>15848</MaxCodeEqui>
+               </Computed>
+            </Specifs>
+            <Encoding>
+               <el>
+                  <NumCode>0 533</NumCode>
+                  <Name>"000"</Name> <!--10101000010000-->
+               </el> <!--Kth=0-->
+               <el>
+                  <NumCode>1 545</NumCode>
+                  <Name>"001"</Name> <!--10000100010000-->
+               </el> <!--Kth=1-->
+               <el>
+                  <NumCode>2 635</NumCode>
+                  <Name>"002"</Name> <!--11011110010000-->
+               </el> <!--Kth=2-->
+               <el>
+                  <NumCode>3 649</NumCode>
+                  <Name>"003"</Name> <!--10010001010000-->
+               </el> <!--Kth=3-->
+               <el>
+                  <NumCode>4 707</NumCode>
+                  <Name>"004"</Name> <!--11000011010000-->
+               </el> <!--Kth=4-->
+               <el>
+                  <NumCode>5 753</NumCode>
+                  <Name>"005"</Name> <!--10001111010000-->
+               </el> <!--Kth=5-->
+               <el>
+                  <NumCode>6 879</NumCode>
+                  <Name>"006"</Name> <!--11110110110000-->
+               </el> <!--Kth=6-->
+               <el>
+                  <NumCode>7 911</NumCode>
+                  <Name>"007"</Name> <!--11110001110000-->
+               </el> <!--Kth=7-->
+               <el>
+                  <NumCode>8 987</NumCode>
+                  <Name>"008"</Name> <!--11011011110000-->
+               </el> <!--Kth=8-->
+               <el>
+                  <NumCode>9 1082</NumCode>
+                  <Name>"009"</Name> <!--01011100001000-->
+               </el> <!--Kth=9-->
+               <el>
+                  <NumCode>10 1095</NumCode>
+                  <Name>"010"</Name> <!--11100010001000-->
+               </el> <!--Kth=10-->
+               <el>
+                  <NumCode>11 1115</NumCode>
+                  <Name>"011"</Name> <!--11011010001000-->
+               </el> <!--Kth=11-->
+               <el>
+                  <NumCode>12 1133</NumCode>
+                  <Name>"012"</Name> <!--10110110001000-->
+               </el> <!--Kth=12-->
+               <el>
+                  <NumCode>13 1137</NumCode>
+                  <Name>"013"</Name> <!--10001110001000-->
+               </el> <!--Kth=13-->
+               <el>
+                  <NumCode>14 1182</NumCode>
+                  <Name>"014"</Name> <!--01111001001000-->
+               </el> <!--Kth=14-->
+               <el>
+                  <NumCode>15 1199</NumCode>
+                  <Name>"015"</Name> <!--11110101001000-->
+               </el> <!--Kth=15-->
+               <el>
+                  <NumCode>16 1203</NumCode>
+                  <Name>"016"</Name> <!--11001101001000-->
+               </el> <!--Kth=16-->
+               <el>
+                  <NumCode>17 1218</NumCode>
+                  <Name>"017"</Name> <!--01000011001000-->
+               </el> <!--Kth=17-->
+               <el>
+                  <NumCode>18 1270</NumCode>
+                  <Name>"018"</Name> <!--01101111001000-->
+               </el> <!--Kth=18-->
+               <el>
+                  <NumCode>19 1295</NumCode>
+                  <Name>"019"</Name> <!--11110000101000-->
+               </el> <!--Kth=19-->
+               <el>
+                  <NumCode>20 1297</NumCode>
+                  <Name>"020"</Name> <!--10001000101000-->
+               </el> <!--Kth=20-->
+               <el>
+                  <NumCode>21 1335</NumCode>
+                  <Name>"021"</Name> <!--11101100101000-->
+               </el> <!--Kth=21-->
+               <el>
+                  <NumCode>22 1495</NumCode>
+                  <Name>"022"</Name> <!--11101011101000-->
+               </el> <!--Kth=22-->
+               <el>
+                  <NumCode>23 1505</NumCode>
+                  <Name>"023"</Name> <!--10000111101000-->
+               </el> <!--Kth=23-->
+               <el>
+                  <NumCode>24 1558</NumCode>
+                  <Name>"024"</Name> <!--01101000011000-->
+               </el> <!--Kth=24-->
+               <el>
+                  <NumCode>25 1582</NumCode>
+                  <Name>"025"</Name> <!--01110100011000-->
+               </el> <!--Kth=25-->
+               <el>
+                  <NumCode>26 1593</NumCode>
+                  <Name>"026"</Name> <!--10011100011000-->
+               </el> <!--Kth=26-->
+               <el>
+                  <NumCode>27 1635</NumCode>
+                  <Name>"027"</Name> <!--11000110011000-->
+               </el> <!--Kth=27-->
+               <el>
+                  <NumCode>28 1749</NumCode>
+                  <Name>"028"</Name> <!--10101011011000-->
+               </el> <!--Kth=28-->
+               <el>
+                  <NumCode>29 1770</NumCode>
+                  <Name>"029"</Name> <!--01010111011000-->
+               </el> <!--Kth=29-->
+               <el>
+                  <NumCode>30 1821</NumCode>
+                  <Name>"030"</Name> <!--10111000111000-->
+               </el> <!--Kth=30-->
+               <el>
+                  <NumCode>31 1861</NumCode>
+                  <Name>"031"</Name> <!--10100010111000-->
+               </el> <!--Kth=31-->
+               <el>
+                  <NumCode>32 1867</NumCode>
+                  <Name>"032"</Name> <!--11010010111000-->
+               </el> <!--Kth=32-->
+               <el>
+                  <NumCode>33 1874</NumCode>
+                  <Name>"033"</Name> <!--01001010111000-->
+               </el> <!--Kth=33-->
+               <el>
+                  <NumCode>34 1970</NumCode>
+                  <Name>"034"</Name> <!--01001101111000-->
+               </el> <!--Kth=34-->
+               <el>
+                  <NumCode>35 1973</NumCode>
+                  <Name>"035"</Name> <!--10101101111000-->
+               </el> <!--Kth=35-->
+               <el>
+                  <NumCode>36 2124</NumCode>
+                  <Name>"036"</Name> <!--00110010000100-->
+               </el> <!--Kth=36-->
+               <el>
+                  <NumCode>37 2133</NumCode>
+                  <Name>"037"</Name> <!--10101010000100-->
+               </el> <!--Kth=37-->
+               <el>
+                  <NumCode>38 2145</NumCode>
+                  <Name>"038"</Name> <!--10000110000100-->
+               </el> <!--Kth=38-->
+               <el>
+                  <NumCode>39 2193</NumCode>
+                  <Name>"039"</Name> <!--10001001000100-->
+               </el> <!--Kth=39-->
+               <el>
+                  <NumCode>40 2204</NumCode>
+                  <Name>"040"</Name> <!--00111001000100-->
+               </el> <!--Kth=40-->
+               <el>
+                  <NumCode>41 2247</NumCode>
+                  <Name>"041"</Name> <!--11100011000100-->
+               </el> <!--Kth=41-->
+               <el>
+                  <NumCode>42 2274</NumCode>
+                  <Name>"042"</Name> <!--01000111000100-->
+               </el> <!--Kth=42-->
+               <el>
+                  <NumCode>43 2327</NumCode>
+                  <Name>"043"</Name> <!--11101000100100-->
+               </el> <!--Kth=43-->
+               <el>
+                  <NumCode>44 2349</NumCode>
+                  <Name>"044"</Name> <!--10110100100100-->
+               </el> <!--Kth=44-->
+               <el>
+                  <NumCode>45 2362</NumCode>
+                  <Name>"045"</Name> <!--01011100100100-->
+               </el> <!--Kth=45-->
+               <el>
+                  <NumCode>46 2379</NumCode>
+                  <Name>"046"</Name> <!--11010010100100-->
+               </el> <!--Kth=46-->
+               <el>
+                  <NumCode>47 2467</NumCode>
+                  <Name>"047"</Name> <!--11000101100100-->
+               </el> <!--Kth=47-->
+               <el>
+                  <NumCode>48 2478</NumCode>
+                  <Name>"048"</Name> <!--01110101100100-->
+               </el> <!--Kth=48-->
+               <el>
+                  <NumCode>49 2516</NumCode>
+                  <Name>"049"</Name> <!--00101011100100-->
+               </el> <!--Kth=49-->
+               <el>
+                  <NumCode>50 2533</NumCode>
+                  <Name>"050"</Name> <!--10100111100100-->
+               </el> <!--Kth=50-->
+               <el>
+                  <NumCode>51 2590</NumCode>
+                  <Name>"051"</Name> <!--01111000010100-->
+               </el> <!--Kth=51-->
+               <el>
+                  <NumCode>52 2649</NumCode>
+                  <Name>"052"</Name> <!--10011010010100-->
+               </el> <!--Kth=52-->
+               <el>
+                  <NumCode>53 2669</NumCode>
+                  <Name>"053"</Name> <!--10110110010100-->
+               </el> <!--Kth=53-->
+               <el>
+                  <NumCode>54 2715</NumCode>
+                  <Name>"054"</Name> <!--11011001010100-->
+               </el> <!--Kth=54-->
+               <el>
+                  <NumCode>55 2741</NumCode>
+                  <Name>"055"</Name> <!--10101101010100-->
+               </el> <!--Kth=55-->
+               <el>
+                  <NumCode>56 2859</NumCode>
+                  <Name>"056"</Name> <!--11010100110100-->
+               </el> <!--Kth=56-->
+               <el>
+                  <NumCode>57 2899</NumCode>
+                  <Name>"057"</Name> <!--11001010110100-->
+               </el> <!--Kth=57-->
+               <el>
+                  <NumCode>58 2918</NumCode>
+                  <Name>"058"</Name> <!--01100110110100-->
+               </el> <!--Kth=58-->
+               <el>
+                  <NumCode>59 2973</NumCode>
+                  <Name>"059"</Name> <!--10111001110100-->
+               </el> <!--Kth=59-->
+               <el>
+                  <NumCode>60 3017</NumCode>
+                  <Name>"060"</Name> <!--10010011110100-->
+               </el> <!--Kth=60-->
+               <el>
+                  <NumCode>61 3038</NumCode>
+                  <Name>"061"</Name> <!--01111011110100-->
+               </el> <!--Kth=61-->
+               <el>
+                  <NumCode>62 3132</NumCode>
+                  <Name>"062"</Name> <!--00111100001100-->
+               </el> <!--Kth=62-->
+               <el>
+                  <NumCode>63 3158</NumCode>
+                  <Name>"063"</Name> <!--01101010001100-->
+               </el> <!--Kth=63-->
+               <el>
+                  <NumCode>64 3172</NumCode>
+                  <Name>"064"</Name> <!--00100110001100-->
+               </el> <!--Kth=64-->
+               <el>
+                  <NumCode>65 3238</NumCode>
+                  <Name>"065"</Name> <!--01100101001100-->
+               </el> <!--Kth=65-->
+               <el>
+                  <NumCode>66 3241</NumCode>
+                  <Name>"066"</Name> <!--10010101001100-->
+               </el> <!--Kth=66-->
+               <el>
+                  <NumCode>67 3275</NumCode>
+                  <Name>"067"</Name> <!--11010011001100-->
+               </el> <!--Kth=67-->
+               <el>
+                  <NumCode>68 3293</NumCode>
+                  <Name>"068"</Name> <!--10111011001100-->
+               </el> <!--Kth=68-->
+               <el>
+                  <NumCode>69 3358</NumCode>
+                  <Name>"069"</Name> <!--01111000101100-->
+               </el> <!--Kth=69-->
+               <el>
+                  <NumCode>70 3405</NumCode>
+                  <Name>"070"</Name> <!--10110010101100-->
+               </el> <!--Kth=70-->
+               <el>
+                  <NumCode>71 3427</NumCode>
+                  <Name>"071"</Name> <!--11000110101100-->
+               </el> <!--Kth=71-->
+               <el>
+                  <NumCode>72 3445</NumCode>
+                  <Name>"072"</Name> <!--10101110101100-->
+               </el> <!--Kth=72-->
+               <el>
+                  <NumCode>73 3483</NumCode>
+                  <Name>"073"</Name> <!--11011001101100-->
+               </el> <!--Kth=73-->
+               <el>
+                  <NumCode>74 3534</NumCode>
+                  <Name>"074"</Name> <!--01110011101100-->
+               </el> <!--Kth=74-->
+               <el>
+                  <NumCode>75 3538</NumCode>
+                  <Name>"075"</Name> <!--01001011101100-->
+               </el> <!--Kth=75-->
+               <el>
+                  <NumCode>76 3623</NumCode>
+                  <Name>"076"</Name> <!--11100100011100-->
+               </el> <!--Kth=76-->
+               <el>
+                  <NumCode>77 3634</NumCode>
+                  <Name>"077"</Name> <!--01001100011100-->
+               </el> <!--Kth=77-->
+               <el>
+                  <NumCode>78 3658</NumCode>
+                  <Name>"078"</Name> <!--01010010011100-->
+               </el> <!--Kth=78-->
+               <el>
+                  <NumCode>79 3809</NumCode>
+                  <Name>"079"</Name> <!--10000111011100-->
+               </el> <!--Kth=79-->
+               <el>
+                  <NumCode>80 3823</NumCode>
+                  <Name>"080"</Name> <!--11110111011100-->
+               </el> <!--Kth=80-->
+               <el>
+                  <NumCode>81 3828</NumCode>
+                  <Name>"081"</Name> <!--00101111011100-->
+               </el> <!--Kth=81-->
+               <el>
+                  <NumCode>82 3963</NumCode>
+                  <Name>"082"</Name> <!--11011110111100-->
+               </el> <!--Kth=82-->
+               <el>
+                  <NumCode>83 4257</NumCode>
+                  <Name>"083"</Name> <!--10000101000010-->
+               </el> <!--Kth=83-->
+               <el>
+                  <NumCode>84 4284</NumCode>
+                  <Name>"084"</Name> <!--00111101000010-->
+               </el> <!--Kth=84-->
+               <el>
+                  <NumCode>85 4335</NumCode>
+                  <Name>"085"</Name> <!--11110111000010-->
+               </el> <!--Kth=85-->
+               <el>
+                  <NumCode>86 4341</NumCode>
+                  <Name>"086"</Name> <!--10101111000010-->
+               </el> <!--Kth=86-->
+               <el>
+                  <NumCode>87 4396</NumCode>
+                  <Name>"087"</Name> <!--00110100100010-->
+               </el> <!--Kth=87-->
+               <el>
+                  <NumCode>88 4466</NumCode>
+                  <Name>"088"</Name> <!--01001110100010-->
+               </el> <!--Kth=88-->
+               <el>
+                  <NumCode>89 4537</NumCode>
+                  <Name>"089"</Name> <!--10011101100010-->
+               </el> <!--Kth=89-->
+               <el>
+                  <NumCode>90 4551</NumCode>
+                  <Name>"090"</Name> <!--11100011100010-->
+               </el> <!--Kth=90-->
+               <el>
+                  <NumCode>91 4573</NumCode>
+                  <Name>"091"</Name> <!--10111011100010-->
+               </el> <!--Kth=91-->
+               <el>
+                  <NumCode>92 4663</NumCode>
+                  <Name>"092"</Name> <!--11101100010010-->
+               </el> <!--Kth=92-->
+               <el>
+                  <NumCode>93 4666</NumCode>
+                  <Name>"093"</Name> <!--01011100010010-->
+               </el> <!--Kth=93-->
+               <el>
+                  <NumCode>94 4685</NumCode>
+                  <Name>"094"</Name> <!--10110010010010-->
+               </el> <!--Kth=94-->
+               <el>
+                  <NumCode>95 4691</NumCode>
+                  <Name>"095"</Name> <!--11001010010010-->
+               </el> <!--Kth=95-->
+               <el>
+                  <NumCode>96 4718</NumCode>
+                  <Name>"096"</Name> <!--01110110010010-->
+               </el> <!--Kth=96-->
+               <el>
+                  <NumCode>97 4774</NumCode>
+                  <Name>"097"</Name> <!--01100101010010-->
+               </el> <!--Kth=97-->
+               <el>
+                  <NumCode>98 4779</NumCode>
+                  <Name>"098"</Name> <!--11010101010010-->
+               </el> <!--Kth=98-->
+               <el>
+                  <NumCode>99 4822</NumCode>
+                  <Name>"099"</Name> <!--01101011010010-->
+               </el> <!--Kth=99-->
+               <el>
+                  <NumCode>100 4825</NumCode>
+                  <Name>"100"</Name> <!--10011011010010-->
+               </el> <!--Kth=100-->
+               <el>
+                  <NumCode>101 4840</NumCode>
+                  <Name>"101"</Name> <!--00010111010010-->
+               </el> <!--Kth=101-->
+               <el>
+                  <NumCode>102 4938</NumCode>
+                  <Name>"102"</Name> <!--01010010110010-->
+               </el> <!--Kth=102-->
+               <el>
+                  <NumCode>103 4963</NumCode>
+                  <Name>"103"</Name> <!--11000110110010-->
+               </el> <!--Kth=103-->
+               <el>
+                  <NumCode>104 4980</NumCode>
+                  <Name>"104"</Name> <!--00101110110010-->
+               </el> <!--Kth=104-->
+               <el>
+                  <NumCode>105 5060</NumCode>
+                  <Name>"105"</Name> <!--00100011110010-->
+               </el> <!--Kth=105-->
+               <el>
+                  <NumCode>106 5181</NumCode>
+                  <Name>"106"</Name> <!--10111100001010-->
+               </el> <!--Kth=106-->
+               <el>
+                  <NumCode>107 5240</NumCode>
+                  <Name>"107"</Name> <!--00011110001010-->
+               </el> <!--Kth=107-->
+               <el>
+                  <NumCode>108 5325</NumCode>
+                  <Name>"108"</Name> <!--10110011001010-->
+               </el> <!--Kth=108-->
+               <el>
+                  <NumCode>109 5331</NumCode>
+                  <Name>"109"</Name> <!--11001011001010-->
+               </el> <!--Kth=109-->
+               <el>
+                  <NumCode>110 5332</NumCode>
+                  <Name>"110"</Name> <!--00101011001010-->
+               </el> <!--Kth=110-->
+               <el>
+                  <NumCode>111 5419</NumCode>
+                  <Name>"111"</Name> <!--11010100101010-->
+               </el> <!--Kth=111-->
+               <el>
+                  <NumCode>112 5461</NumCode>
+                  <Name>"112"</Name> <!--10101010101010-->
+               </el> <!--Kth=112-->
+               <el>
+                  <NumCode>113 5466</NumCode>
+                  <Name>"113"</Name> <!--01011010101010-->
+               </el> <!--Kth=113-->
+               <el>
+                  <NumCode>114 5478</NumCode>
+                  <Name>"114"</Name> <!--01100110101010-->
+               </el> <!--Kth=114-->
+               <el>
+                  <NumCode>115 5576</NumCode>
+                  <Name>"115"</Name> <!--00010011101010-->
+               </el> <!--Kth=115-->
+               <el>
+                  <NumCode>116 5684</NumCode>
+                  <Name>"116"</Name> <!--00101100011010-->
+               </el> <!--Kth=116-->
+               <el>
+                  <NumCode>117 5724</NumCode>
+                  <Name>"117"</Name> <!--00111010011010-->
+               </el> <!--Kth=117-->
+               <el>
+                  <NumCode>118 5733</NumCode>
+                  <Name>"118"</Name> <!--10100110011010-->
+               </el> <!--Kth=118-->
+               <el>
+                  <NumCode>119 5805</NumCode>
+                  <Name>"119"</Name> <!--10110101011010-->
+               </el> <!--Kth=119-->
+               <el>
+                  <NumCode>120 5809</NumCode>
+                  <Name>"120"</Name> <!--10001101011010-->
+               </el> <!--Kth=120-->
+               <el>
+                  <NumCode>121 5835</NumCode>
+                  <Name>"121"</Name> <!--11010011011010-->
+               </el> <!--Kth=121-->
+               <el>
+                  <NumCode>122 5879</NumCode>
+                  <Name>"122"</Name> <!--11101111011010-->
+               </el> <!--Kth=122-->
+               <el>
+                  <NumCode>123 5993</NumCode>
+                  <Name>"123"</Name> <!--10010110111010-->
+               </el> <!--Kth=123-->
+               <el>
+                  <NumCode>124 6210</NumCode>
+                  <Name>"124"</Name> <!--01000010000110-->
+               </el> <!--Kth=124-->
+               <el>
+                  <NumCode>125 6362</NumCode>
+                  <Name>"125"</Name> <!--01011011000110-->
+               </el> <!--Kth=125-->
+               <el>
+                  <NumCode>126 6372</NumCode>
+                  <Name>"126"</Name> <!--00100111000110-->
+               </el> <!--Kth=126-->
+               <el>
+                  <NumCode>127 6453</NumCode>
+                  <Name>"127"</Name> <!--10101100100110-->
+               </el> <!--Kth=127-->
+               <el>
+                  <NumCode>128 6486</NumCode>
+                  <Name>"128"</Name> <!--01101010100110-->
+               </el> <!--Kth=128-->
+               <el>
+                  <NumCode>129 6489</NumCode>
+                  <Name>"129"</Name> <!--10011010100110-->
+               </el> <!--Kth=129-->
+               <el>
+                  <NumCode>130 6504</NumCode>
+                  <Name>"130"</Name> <!--00010110100110-->
+               </el> <!--Kth=130-->
+               <el>
+                  <NumCode>131 6582</NumCode>
+                  <Name>"131"</Name> <!--01101101100110-->
+               </el> <!--Kth=131-->
+               <el>
+                  <NumCode>132 6604</NumCode>
+                  <Name>"132"</Name> <!--00110011100110-->
+               </el> <!--Kth=132-->
+               <el>
+                  <NumCode>133 6635</NumCode>
+                  <Name>"133"</Name> <!--11010111100110-->
+               </el> <!--Kth=133-->
+               <el>
+                  <NumCode>134 6713</NumCode>
+                  <Name>"134"</Name> <!--10011100010110-->
+               </el> <!--Kth=134-->
+               <el>
+                  <NumCode>135 6727</NumCode>
+                  <Name>"135"</Name> <!--11100010010110-->
+               </el> <!--Kth=135-->
+               <el>
+                  <NumCode>136 6763</NumCode>
+                  <Name>"136"</Name> <!--11010110010110-->
+               </el> <!--Kth=136-->
+               <el>
+                  <NumCode>137 6876</NumCode>
+                  <Name>"137"</Name> <!--00111011010110-->
+               </el> <!--Kth=137-->
+               <el>
+                  <NumCode>138 7107</NumCode>
+                  <Name>"138"</Name> <!--11000011110110-->
+               </el> <!--Kth=138-->
+               <el>
+                  <NumCode>139 7241</NumCode>
+                  <Name>"139"</Name> <!--10010010001110-->
+               </el> <!--Kth=139-->
+               <el>
+                  <NumCode>140 7278</NumCode>
+                  <Name>"140"</Name> <!--01110110001110-->
+               </el> <!--Kth=140-->
+               <el>
+                  <NumCode>141 7283</NumCode>
+                  <Name>"141"</Name> <!--11001110001110-->
+               </el> <!--Kth=141-->
+               <el>
+                  <NumCode>142 7613</NumCode>
+                  <Name>"142"</Name> <!--10111101101110-->
+               </el> <!--Kth=142-->
+               <el>
+                  <NumCode>143 7633</NumCode>
+                  <Name>"143"</Name> <!--10001011101110-->
+               </el> <!--Kth=143-->
+               <el>
+                  <NumCode>144 7655</NumCode>
+                  <Name>"144"</Name> <!--11100111101110-->
+               </el> <!--Kth=144-->
+               <el>
+                  <NumCode>145 7748</NumCode>
+                  <Name>"145"</Name> <!--00100010011110-->
+               </el> <!--Kth=145-->
+               <el>
+                  <NumCode>146 7771</NumCode>
+                  <Name>"146"</Name> <!--11011010011110-->
+               </el> <!--Kth=146-->
+               <el>
+                  <NumCode>147 7798</NumCode>
+                  <Name>"147"</Name> <!--01101110011110-->
+               </el> <!--Kth=147-->
+               <el>
+                  <NumCode>148 7906</NumCode>
+                  <Name>"148"</Name> <!--01000111011110-->
+               </el> <!--Kth=148-->
+               <el>
+                  <NumCode>149 8519</NumCode>
+                  <Name>"149"</Name> <!--11100010100001-->
+               </el> <!--Kth=149-->
+               <el>
+                  <NumCode>150 8546</NumCode>
+                  <Name>"150"</Name> <!--01000110100001-->
+               </el> <!--Kth=150-->
+               <el>
+                  <NumCode>151 8571</NumCode>
+                  <Name>"151"</Name> <!--11011110100001-->
+               </el> <!--Kth=151-->
+               <el>
+                  <NumCode>152 8659</NumCode>
+                  <Name>"152"</Name> <!--11001011100001-->
+               </el> <!--Kth=152-->
+               <el>
+                  <NumCode>153 8686</NumCode>
+                  <Name>"153"</Name> <!--01110111100001-->
+               </el> <!--Kth=153-->
+               <el>
+                  <NumCode>154 8779</NumCode>
+                  <Name>"154"</Name> <!--11010010010001-->
+               </el> <!--Kth=154-->
+               <el>
+                  <NumCode>155 8785</NumCode>
+                  <Name>"155"</Name> <!--10001010010001-->
+               </el> <!--Kth=155-->
+               <el>
+                  <NumCode>156 8818</NumCode>
+                  <Name>"156"</Name> <!--01001110010001-->
+               </el> <!--Kth=156-->
+               <el>
+                  <NumCode>157 8901</NumCode>
+                  <Name>"157"</Name> <!--10100011010001-->
+               </el> <!--Kth=157-->
+               <el>
+                  <NumCode>158 8920</NumCode>
+                  <Name>"158"</Name> <!--00011011010001-->
+               </el> <!--Kth=158-->
+               <el>
+                  <NumCode>159 8951</NumCode>
+                  <Name>"159"</Name> <!--11101111010001-->
+               </el> <!--Kth=159-->
+               <el>
+                  <NumCode>160 9053</NumCode>
+                  <Name>"160"</Name> <!--10111010110001-->
+               </el> <!--Kth=160-->
+               <el>
+                  <NumCode>161 9065</NumCode>
+                  <Name>"161"</Name> <!--10010110110001-->
+               </el> <!--Kth=161-->
+               <el>
+                  <NumCode>162 9320</NumCode>
+                  <Name>"162"</Name> <!--00010110001001-->
+               </el> <!--Kth=162-->
+               <el>
+                  <NumCode>163 9332</NumCode>
+                  <Name>"163"</Name> <!--00101110001001-->
+               </el> <!--Kth=163-->
+               <el>
+                  <NumCode>164 9417</NumCode>
+                  <Name>"164"</Name> <!--10010011001001-->
+               </el> <!--Kth=164-->
+               <el>
+                  <NumCode>165 9424</NumCode>
+                  <Name>"165"</Name> <!--00001011001001-->
+               </el> <!--Kth=165-->
+               <el>
+                  <NumCode>166 9443</NumCode>
+                  <Name>"166"</Name> <!--11000111001001-->
+               </el> <!--Kth=166-->
+               <el>
+                  <NumCode>167 9546</NumCode>
+                  <Name>"167"</Name> <!--01010010101001-->
+               </el> <!--Kth=167-->
+               <el>
+                  <NumCode>168 9558</NumCode>
+                  <Name>"168"</Name> <!--01101010101001-->
+               </el> <!--Kth=168-->
+               <el>
+                  <NumCode>169 9573</NumCode>
+                  <Name>"169"</Name> <!--10100110101001-->
+               </el> <!--Kth=169-->
+               <el>
+                  <NumCode>170 9805</NumCode>
+                  <Name>"170"</Name> <!--10110010011001-->
+               </el> <!--Kth=170-->
+               <el>
+                  <NumCode>171 9822</NumCode>
+                  <Name>"171"</Name> <!--01111010011001-->
+               </el> <!--Kth=171-->
+               <el>
+                  <NumCode>172 9830</NumCode>
+                  <Name>"172"</Name> <!--01100110011001-->
+               </el> <!--Kth=172-->
+               <el>
+                  <NumCode>173 10072</NumCode>
+                  <Name>"173"</Name> <!--00011010111001-->
+               </el> <!--Kth=173-->
+               <el>
+                  <NumCode>174 10103</NumCode>
+                  <Name>"174"</Name> <!--11101110111001-->
+               </el> <!--Kth=174-->
+               <el>
+                  <NumCode>175 10359</NumCode>
+                  <Name>"175"</Name> <!--11101110000101-->
+               </el> <!--Kth=175-->
+               <el>
+                  <NumCode>176 10362</NumCode>
+                  <Name>"176"</Name> <!--01011110000101-->
+               </el> <!--Kth=176-->
+               <el>
+                  <NumCode>177 10462</NumCode>
+                  <Name>"177"</Name> <!--01111011000101-->
+               </el> <!--Kth=177-->
+               <el>
+                  <NumCode>178 10480</NumCode>
+                  <Name>"178"</Name> <!--00001111000101-->
+               </el> <!--Kth=178-->
+               <el>
+                  <NumCode>179 10578</NumCode>
+                  <Name>"179"</Name> <!--01001010100101-->
+               </el> <!--Kth=179-->
+               <el>
+                  <NumCode>180 10604</NumCode>
+                  <Name>"180"</Name> <!--00110110100101-->
+               </el> <!--Kth=180-->
+               <el>
+                  <NumCode>181 10717</NumCode>
+                  <Name>"181"</Name> <!--10111011100101-->
+               </el> <!--Kth=181-->
+               <el>
+                  <NumCode>182 10836</NumCode>
+                  <Name>"182"</Name> <!--00101010010101-->
+               </el> <!--Kth=182-->
+               <el>
+                  <NumCode>183 10851</NumCode>
+                  <Name>"183"</Name> <!--11000110010101-->
+               </el> <!--Kth=183-->
+               <el>
+                  <NumCode>184 10862</NumCode>
+                  <Name>"184"</Name> <!--01110110010101-->
+               </el> <!--Kth=184-->
+               <el>
+                  <NumCode>185 11223</NumCode>
+                  <Name>"185"</Name> <!--11101011110101-->
+               </el> <!--Kth=185-->
+               <el>
+                  <NumCode>186 11352</NumCode>
+                  <Name>"186"</Name> <!--00011010001101-->
+               </el> <!--Kth=186-->
+               <el>
+                  <NumCode>187 11362</NumCode>
+                  <Name>"187"</Name> <!--01000110001101-->
+               </el> <!--Kth=187-->
+               <el>
+                  <NumCode>188 11500</NumCode>
+                  <Name>"188"</Name> <!--00110111001101-->
+               </el> <!--Kth=188-->
+               <el>
+                  <NumCode>189 11750</NumCode>
+                  <Name>"189"</Name> <!--01100111101101-->
+               </el> <!--Kth=189-->
+               <el>
+                  <NumCode>190 11755</NumCode>
+                  <Name>"190"</Name> <!--11010111101101-->
+               </el> <!--Kth=190-->
+               <el>
+                  <NumCode>191 11888</NumCode>
+                  <Name>"191"</Name> <!--00001110011101-->
+               </el> <!--Kth=191-->
+               <el>
+                  <NumCode>192 12531</NumCode>
+                  <Name>"192"</Name> <!--11001111000011-->
+               </el> <!--Kth=192-->
+               <el>
+                  <NumCode>193 12900</NumCode>
+                  <Name>"193"</Name> <!--00100110010011-->
+               </el> <!--Kth=193-->
+               <el>
+                  <NumCode>194 13435</NumCode>
+                  <Name>"194"</Name> <!--11011110001011-->
+               </el> <!--Kth=194-->
+               <el>
+                  <NumCode>195 13676</NumCode>
+                  <Name>"195"</Name> <!--00110110101011-->
+               </el> <!--Kth=195-->
+               <el>
+                  <NumCode>196 13681</NumCode>
+                  <Name>"196"</Name> <!--10001110101011-->
+               </el> <!--Kth=196-->
+               <el>
+                  <NumCode>197 14064</NumCode>
+                  <Name>"197"</Name> <!--00001111011011-->
+               </el> <!--Kth=197-->
+               <el>
+                  <NumCode>198 15094</NumCode>
+                  <Name>"198"</Name> <!--01101111010111-->
+               </el> <!--Kth=198-->
+               <el>
+                  <NumCode>199 15226</NumCode>
+                  <Name>"199"</Name> <!--01011110110111-->
+               </el> <!--Kth=199-->
+            </Encoding>
+         </BitEncoding>
+         <GeometryCodedTarget>
+            <Type>"IGNIndoor"</Type>
+            <NbBits>14</NbBits>
+            <CenterF>299.5 299.5</CenterF>
+            <CornEl1>409.45672577728493 409.369199135549081</CornEl1>
+            <CornEl2>189.63080086445089 409.45672577728493</CornEl2>
+            <SzCCB>1</SzCCB>
+            <ThickN_WhiteInt>0.5</ThickN_WhiteInt>
+            <ThickN_Code>0.35</ThickN_Code>
+            <ThickN_WhiteExt>0.04</ThickN_WhiteExt>
+            <ThickN_BorderExt>0.04</ThickN_BorderExt>
+            <ThickN_Car>0.766295090390226</ThickN_Car>
+            <ChessBoardAngle>0.785</ChessBoardAngle>
+            <ModeFlight>0</ModeFlight>
+            <CBAtTop>0</CBAtTop>
+            <WithChessBoard>1</WithChessBoard>
+            <WhiteBackGround>1</WhiteBackGround>
+            <ZeroIsBackGround>1</ZeroIsBackGround>
+            <AntiClockWiseBit>1</AntiClockWiseBit>
+            <RayOrientTablet>-1</RayOrientTablet>
+            <CenterOrientTablet>0 0</CenterOrientTablet>
+            <RayCenterMiniTarget>-1</RayCenterMiniTarget>
+         </GeometryCodedTarget>
+         <Centers>
+            <el>437.451041393573973 518.848472137260046</el> <!--Kth=0-->
+            <el>328.609031927409092 556.977944345435731</el> <!--Kth=1-->
+            <el>214.015088491966395 544.116059049017167</el> <!--Kth=2-->
+            <el>116.345640810475345 482.800836815207219</el> <!--Kth=3-->
+            <el>54.952648933319352 385.180345345870194</el> <!--Kth=4-->
+            <el>42 270.596167846014964</el> <!--Kth=5-->
+            <el>80.031823452969931 161.732790219285221</el> <!--Kth=6-->
+            <el>161.548958606426055 80.151527862739954</el> <!--Kth=7-->
+            <el>270.390968072590908 42.022055654564305</el> <!--Kth=8-->
+            <el>384.984911508033576 54.88394095098279</el> <!--Kth=9-->
+            <el>482.654359189524655 116.199163184792809</el> <!--Kth=10-->
+            <el>544.047351066680676 213.819654654129806</el> <!--Kth=11-->
+            <el>557 328.403832153985036</el> <!--Kth=12-->
+            <el>518.968176547030112 437.267209780714779</el> <!--Kth=13-->
+         </Centers>
+      </FullSpecifTarget>
+   </Data>
+</Root>
