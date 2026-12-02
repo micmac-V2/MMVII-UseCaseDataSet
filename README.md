@@ -19,6 +19,7 @@ links to their tutorials and processing scripts.
 | [Circular Coded Targets](./Circular-Coded-Targets/) | Images from two cameras of a calibration panel with coded and uncoded circular targets whose 3D coordinates are known. The workflow detects targets, estimates image poses, refines them with bundle adjustment, and estimates the camera block. | [Circular Coded Targets](https://github.com/micmac-V2/MMVII-UseCaseDataSet/wiki/Circular-Coded-Targets) | [`cmds_Circular-Coded-Targets.sh`](./Circular-Coded-Targets/cmds_Circular-Coded-Targets.sh) |
 | [Aerial-Satellite](./Aerial-Satellite/) | A hybrid dataset containing aerial and satellite images of the same scene. It demonstrates a global bundle adjustment combining perspective aerial cameras and pushbroom satellite cameras. | [Aerial-Satellite](https://github.com/micmac-V2/MMVII-UseCaseDataSet/wiki/Aerial-and-Satellite-Hybrid-Adjustment) | [`cmds_Aerial-Satellite.sh`](./Aerial-Satellite/cmds_Aerial-Satellite.sh) |
 | [TopoMini](./TopoMini/) | A minimal example of a topometric network adjustment using angular and distance observations and approximate coordinates. | [TopoMini](https://github.com/micmac-V2/MMVII-UseCaseDataSet/wiki/TopoMini) | [`cmds_TopoMini.sh`](./TopoMini/cmds_TopoMini.sh) |
+| [Staircase](./Staircase/) | An example of TLS, photo and survey global adjustment. | [TopoMini](https://github.com/micmac-V2/MMVII-UseCaseDataSet/wiki/Mix-TLS-Photo-Survey) | [`cmds_combi.sh`](./Staircase/cmds_combi.sh) |
 
 ## Requirements
 
